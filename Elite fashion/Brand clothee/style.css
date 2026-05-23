@@ -1,0 +1,25 @@
+/* ABOUT PAGE DESIGN */
+
+.about{
+    padding: 100px 20px;
+    text-align: center;
+    background: #f9f9f9;
+}
+
+.about-container{
+    max-width: 800px;
+    margin: auto;
+}
+
+.about h2{
+    font-size: 45px;
+    margin-bottom: 20px;
+    color: black;
+}
+
+.about p{
+    font-size: 18px;
+    line-height: 1.8;
+    margin-bottom: 15px;
+    color: #333;
+}
